@@ -1,3 +1,2 @@
-Iris's Modpack Template
-
-Optimized for QuantumStudios Packs
+# Iris-Modpack-Template
+Optimized 1.12 Template
